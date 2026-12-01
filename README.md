@@ -4,14 +4,14 @@ Material abierto del curso de [JMD Learning](https://jmd-learn.online): cada ses
 
 > Aprende a producir videos explicativos y su copy con un agente de IA y OpenMontage, un orquestador de código abierto: guion, voz, música, escenas y render final en un solo flujo. Cuatro sesiones en vivo de 1 hora: domingos 15, 22 y 29 de noviembre y 6 de diciembre de 2026, de 9:00 a 10:00 pm (Lima).
 
-**4 sesiones** · 3 dictadas · 2 con grabación · 1 con video resumen
+**4 sesiones** · 3 dictadas · 2 con grabación · 2 con video resumen
 
 ## Sesiones
 
 | # | Grupo | Fecha (hora de Lima) | Sesión | Grabación | Videos |
 |---|---|---|---|---|---|
 | 1 | Grupo 1 | dom 15 nov 2026, 9:00 p. m. | [Sesión 1 · Instala y entiende el flujo](#om-01) | [▶ ver](https://us06web.zoom.us/rec/share/JWBry0CJJfvjexg9jYQGuokPlHB3qoOjbtnX-R-GWFSrZCfc_VgCylBiRYNn3nkv.iSSKdQ-l8lcUnBMx?pwd=DAQ77c1z8GrKtSnSfAAAIAAAAAhgf7h5wvR2whvvHnxwpD4e0X8ppyqSHJ1zZBsc5zzHUSymn0UWL4v1o32nQLjAXjAwMDAwNA) | 1 |
-| 2 | Grupo 1 | dom 22 nov 2026, 9:00 p. m. | [Sesión 2 · Guion, voz y música](#om-02) | [▶ ver](https://us06web.zoom.us/rec/share/kfMHgQNCqgTidZMOdttteSJHbqS2ELoGqVaGfLAqMUjAEYkFbC-al8qJfSGfxb1g.iH-_oBqzSSHB1799?pwd=DN2vSVq4-JeDHE-qOwAAIAAAAPXPxnaEhknhI0YxBAEmpw1ObnlYmPOfI0RbgOE4njFJLpdY61cxSp2Q6h4y7IGRWDAwMDAwNA) | — |
+| 2 | Grupo 1 | dom 22 nov 2026, 9:00 p. m. | [Sesión 2 · Guion, voz y música](#om-02) | [▶ ver](https://us06web.zoom.us/rec/share/kfMHgQNCqgTidZMOdttteSJHbqS2ELoGqVaGfLAqMUjAEYkFbC-al8qJfSGfxb1g.iH-_oBqzSSHB1799?pwd=DN2vSVq4-JeDHE-qOwAAIAAAAPXPxnaEhknhI0YxBAEmpw1ObnlYmPOfI0RbgOE4njFJLpdY61cxSp2Q6h4y7IGRWDAwMDAwNA) | 2 |
 | 3 | Grupo 1 | dom 29 nov 2026, 9:00 p. m. | [Sesión 3 · Escenas y video con IA](#om-03) | — | — |
 | 4 | Grupo 1 | dom 6 dic 2026, 9:00 p. m. | [Sesión 4 · Tu video final y su copy](#om-04) | próxima | — |
 
@@ -57,6 +57,10 @@ Lo que aprendes:
 - Escribir un guion por escenas y generar voz y música
 
 ▶ **Grabación:** [ver en Zoom](https://us06web.zoom.us/rec/share/kfMHgQNCqgTidZMOdttteSJHbqS2ELoGqVaGfLAqMUjAEYkFbC-al8qJfSGfxb1g.iH-_oBqzSSHB1799?pwd=DN2vSVq4-JeDHE-qOwAAIAAAAPXPxnaEhknhI0YxBAEmpw1ObnlYmPOfI0RbgOE4njFJLpdY61cxSp2Q6h4y7IGRWDAwMDAwNA) · código `+7=%ZxYB`
+
+🎬 **Videos:**
+- [Resumen en 1 minuto](https://github.com/davrv93/curso-openmontage/releases/download/videos/om-02-resumen-1min.mp4)
+- [Paso a paso](https://github.com/davrv93/curso-openmontage/releases/download/videos/om-02-paso-a-paso.mp4)
 
 📂 **Material:**
 - [Repositorio de OpenMontage](https://github.com/calesthio/OpenMontage)
